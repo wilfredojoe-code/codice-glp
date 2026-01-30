@@ -1,0 +1,47 @@
+[
+    {
+        "nickname": "wilfredojoe",
+        "pass": "Alfay31knet..",
+        "role": "superuser"
+    },
+    {
+        "nickname": "comunal_ven",
+        "pass": "Pdvsa2026*",
+        "role": "publico"
+    },
+    {
+        "nickname": "tropigas_admin",
+        "pass": "Tropi99#",
+        "role": "privado"
+    },
+    {
+        "nickname": "vengas_corp",
+        "pass": "Vengas22$",
+        "role": "privado"
+    },
+    {
+        "nickname": "globalgas_ccs",
+        "pass": "Global77!",
+        "role": "privado"
+    },
+    {
+        "nickname": "domegas_red",
+        "pass": "Domegas33&",
+        "role": "privado"
+    },
+    {
+        "nickname": "tonygas_ruta",
+        "pass": "TonyGas88*",
+        "role": "despachador"
+    },
+    {
+        "nickname": "tigasco_orient",
+        "pass": "Tigasco55%",
+        "role": "despachador"
+    },
+    {
+        "nickname": "supervisor_tecnico",
+        "pass": "ControlGLP_2026",
+        "role": "supervisor"
+    }
+]
